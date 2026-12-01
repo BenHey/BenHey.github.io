@@ -1,0 +1,18 @@
+---
+layout: page
+title: blog
+description: Notes on research, game theory, and machine learning.
+---
+{% if site.posts.size > 0 %}
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    <p class="muted"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%B %-d, %Y' }}</time></p>
+    {% if post.description %}<p>{{ post.description | escape }}</p>{% else %}{{ post.excerpt }}{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>No articles yet. New writing will appear here.</p>
+{% endif %}

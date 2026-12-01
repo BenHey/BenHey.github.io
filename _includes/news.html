@@ -1,0 +1,9 @@
+{% assign updates = site.news | sort: 'date' | reverse %}
+<dl class="news-list">
+  {% for item in updates %}
+  <div class="news-item">
+    <dt><time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%b %d, %Y' }}</time></dt>
+    <dd>{% if item.inline %}{{ item.content }}{% else %}<a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>{% endif %}</dd>
+  </div>
+  {% endfor %}
+</dl>

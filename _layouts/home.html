@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article>
+  <header class="page-header">
+    <h1><strong>{{ site.first_name | escape }}</strong> {{ site.last_name | escape }}</h1>
+    <p class="subtitle"><a href="https://ailab.criteo.com/">Criteo AI Lab</a></p>
+  </header>
+  <div class="biography">
+    <img class="portrait" src="{{ '/assets/img/me.jpg' | relative_url }}" alt="Portrait of Benjamin Heymann" width="600" height="900" fetchpriority="high">
+    <div>{{ content }}</div>
+  </div>
+  <section class="news-section" aria-labelledby="news-heading">
+    <h2 id="news-heading"><a class="heading-link" href="{{ '/news/' | relative_url }}">news</a></h2>
+    {% include news.html %}
+  </section>
+</article>

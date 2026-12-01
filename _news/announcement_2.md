@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: news
 date: 2023-12-19
 inline: true
 related_posts: false
