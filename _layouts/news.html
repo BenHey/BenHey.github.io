@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article class="prose">
+  <header class="page-header"><h1>{% if page.title %}{{ page.title | escape }}{% else %}Research update{% endif %}</h1><p class="muted"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time></p></header>
+  {{ content }}
+  <p><a href="{{ '/news/' | relative_url }}">All news</a></p>
+</article>
